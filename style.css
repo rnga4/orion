@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #000; /* Warna gelap */
+    color: #fff;
+    padding: 40px 20px;
+    border-bottom: 5px solid #25f4ee; /* Warna khas TikTok yang cerah */
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.download-section {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#tiktok-link {
+    width: 70%;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px 0 0 8px;
+    font-size: 1em;
+    outline: none;
+}
+
+#download-button {
+    background-color: #25f4ee; /* Warna cerah */
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#download-button:hover {
+    background-color: #00e0d8;
+}
+
+.instruction {
+    margin-top: 15px;
+    color: #666;
+    font-style: italic;
+}
+
+.features {
+    text-align: left;
+    padding: 20px;
+    background: #e9ebee;
+    border-radius: 8px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.features li {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1 1 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    .input-group {
+        flex-direction: column;
+    }
+
+    #tiktok-link {
+        width: 100%;
+        border-radius: 8px 8px 0 0;
+        margin-bottom: 10px;
+    }
+
+    #download-button {
+        width: 100%;
+        border-radius: 0 0 8px 8px;
+    }
+
+    .features ul {
+        flex-direction: column;
+    }
+}
